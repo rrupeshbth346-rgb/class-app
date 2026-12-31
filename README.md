@@ -1,2 +1,2 @@
 # class-app
-hi
+registration app
